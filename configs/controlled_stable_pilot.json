@@ -1,0 +1,64 @@
+{
+  "profile": "controlled_stable_pilot",
+  "force_augmentation_for_ablation": true,
+  "train_end": "2022-02-28",
+  "validation_end": "2023-08-31",
+  "window": 7,
+  "seeds": [
+    42
+  ],
+  "epochs": 80,
+  "pretrain_epochs": 20,
+  "batch_size": 256,
+  "critic_steps": 3,
+  "hidden_size": 64,
+  "critic_hidden": [
+    64,
+    64,
+    32
+  ],
+  "noise_dim": 8,
+  "dropout": 0.1,
+  "lr": 0.0002,
+  "gradient_penalty": 10.0,
+  "reconstruction_weight": 10.0,
+  "moment_weight": 5.0,
+  "covariance_tolerance": 0.01,
+  "physics_weight": 0.2,
+  "peak_weight": 0.2,
+  "augmentation_ratios": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "variants": [
+    "bootstrap",
+    "unconstrained",
+    "peak",
+    "diffusion",
+    "chemistry",
+    "full"
+  ],
+  "models": [
+    "rf",
+    "hgb",
+    "svr"
+  ],
+  "tasks": [
+    "same_day",
+    "next_day"
+  ],
+  "max_overall_validation_degradation": 0.05,
+  "ap_damping": 0.9,
+  "ap_preference_quantile": 0.1,
+  "ap_max_iter": 500,
+  "ap_convergence_iter": 30,
+  "correlation_threshold": 0.3,
+  "vif_threshold": 10.0,
+  "imbalance_threshold": 0.6,
+  "generation_max_rounds": 40,
+  "rf_trees": 200,
+  "torch_threads": 4,
+  "class_conditioning": true,
+  "gan_class_balanced": true
+}

@@ -1,0 +1,10 @@
+{
+  "source": "E:\\2026论文2\\pm25_experiment\\seasonal_conditional_gan_20261017.py",
+  "source_sha256": "47a5aea336ff2103511df7d241cff17b1fb154bfe6ea8efa250200e19bf324e7",
+  "target": "E:\\2026论文2\\pm25_experiment\\patent_lipschitz_gan_20261020.py",
+  "target_sha256": "8eb6809611f87378ab8c68cbf98740f0f1373e4b94e382460cc422781ecd885d",
+  "scientific_change": "squared(max(gradient_norm-1,0)) instead of squared(gradient_norm-1)",
+  "instrumentation_change": "save first critic step for independent replay",
+  "citation": "https://arxiv.org/pdf/1709.08894v2",
+  "author_code": "https://github.com/lukovnikov/improved_wgan_training/blob/master/gan_toy.py#L95-L110"
+}

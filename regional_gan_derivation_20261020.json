@@ -1,0 +1,8 @@
+{
+  "source": "E:\\2026\u8bba\u65872\\pm25_experiment\\patent_lipschitz_gan_20261020.py",
+  "source_sha256": "8eb6809611f87378ab8c68cbf98740f0f1373e4b94e382460cc422781ecd885d",
+  "target": "E:\\2026\u8bba\u65872\\pm25_experiment\\patent_regional_gan_20261020.py",
+  "target_sha256": "c8ce3163ed7c5f37db187188b92ef0355f507ded9450fcfb161f900009a6aefe",
+  "transformation": "Rename optional two-channel conditioning; allow continuous values. Otherwise identical code.",
+  "off_equivalence": "When regional_on=False both channels are zero; old LP season_off checkpoints remain algebraically identical."
+}
